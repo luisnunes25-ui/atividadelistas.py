@@ -11,6 +11,6 @@
 #for num in (numeros):
 #    if num %2 == 0:
 #        pares.append(num)
-#    else:
+#    else: 
 #        impares.append(num)
 #print('quantidade de pares: {}, e a de impares: {}'.format(pares,impares))

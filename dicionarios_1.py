@@ -9,7 +9,7 @@ agenda = {}
 while True:
     cpf = input("Digite o CPF (ou 'sair' para encerrar): ")
 
-    if cpf.lower() == "sair" or cpf == "":
+    if cpf.lower() == "sair" or cpf == " ":
         break
 
     nome = input("Digite o nome: ")
